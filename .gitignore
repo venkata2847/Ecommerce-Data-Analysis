@@ -7,9 +7,6 @@ venv/
 .venv/
 env/
 
-# Dataset
-Dataset/*.xlsx
-
 # Large cleaned dataset
 Outputs/cleaned_ecommerce_data.csv
 
